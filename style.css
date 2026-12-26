@@ -1,0 +1,25 @@
+body {
+  max-width: 25rem;
+  margin: auto;
+  padding: 1rem;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: white;
+  color: black;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+input, select, button {
+  padding: 0.5rem;
+  font-size: 1rem;
+}
+
+#resultat {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
